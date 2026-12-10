@@ -18,3 +18,7 @@ Without a Form, learners get a button to copy their result (or email it if `mail
 
 ## Trainer copy
 When a participant opens a link made with `course/trainer.html` (it carries `?t=trainer-email`), each finished result is emailed to the owner's private relay and also copied (cc) to that trainer. Without `?t=` only the owner receives it. The trainer address is visible in the link.
+
+## Expanded programme (Dec 2026)
+
+The course now has 23 lessons (about 150 minutes): the original 11 plus 12 new ones covering the global picture, institutions and tools, reading paperwork, packaging and markings, inspection, safe handling and evidence, risk profiling, clandestine labs and concealment (two embedded training videos), investigation and prosecution, case studies, and a searchable glossary with a printable checklist. It has 4 scenarios and a 24-question final assessment (pass mark 17). Photos are in `img/` (Unsplash, credited under each picture). Same registration, certificate and result-email flow as before.
